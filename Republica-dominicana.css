@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #71e1f0;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.contenedor-principal {
+    /* Box model explícito - para que se vea bien */
+    width: 85%; /* ancho del contenedor */
+    max-width: 1000px; /* no más ancho que esto */
+    margin: 30px auto; /* centrado horizontal + margen arriba/abajo */
+    padding: 30px; /* espacio interior grande */
+    border: 10px solid #00695c; /* borde verde turquesa caribeño grueso */
+    border-radius: 20px; /* esquinas redondeadas */
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* sombra para profundidad */
+    box-sizing: border-box; /* padding y border dentro del width */
+}
+
+.cabecera {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 6px dashed #ff6f00;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #00695c;
+    margin: 0;
+}
+
+.imagen-principal {
+    /* Box model en la imagen para que destaque */
+    width: 100%;
+    height: auto;
+    border: 15px solid #ffab91; /* borde color salmón claro para que destaque profe */
+    border-radius: 15px;
+    padding: 10px; /* espacio entre foto y borde */
+    background-color: #fffde7;
+    box-sizing: border-box;
+    margin: 0 0 30px 0; /* margen inferior */
+}
+
+.seccion {
+    margin: 40px 0;
+    padding: 25px;
+    border-left: 8px solid #009688; /* borde izquierdo verde */
+    background-color: #f0fafa;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.autor {
+    text-align: right;
+    font-style: italic;
+    margin-top: 50px;
+    color: #555;
+}
+
+/* ojo utilice la ia solo para confirmar codigos y para pedir
+recomendaciònes y si no sabia algo le decia que me de ejemplos
+y para generar algunos textos*/
